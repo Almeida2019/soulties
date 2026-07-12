@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 const AMAZON_URL =
-  "https://www.amazon.com/s?k=Soul+Ties+%26+The+Hidden+Chains+Gabaiphiwe+Andrew+Mogale&i=stripbooks-intl-ship";
+  "https://www.amazon.co.za/s?k=Soul+Ties+%26+The+Hidden+Chains+Gabaiphiwe+Andrew+Mogale&i=stripbooks";
 
 export const metadata: Metadata = {
   title: "Soul Ties & The Hidden Chains | Gabaiphiwe Andrew Mogale",
