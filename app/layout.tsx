@@ -18,6 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
       "Understanding spiritual bondage and emotional attachments. Discover biblical insight and practical steps toward healing and freedom.",
     keywords: ["soul ties", "emotional healing", "spiritual growth", "Christian books", "Gabaiphiwe Andrew Mogale"],
     authors: [{ name: "Gabaiphiwe Andrew Mogale" }],
+    icons: { icon: "/favicon.svg" },
     openGraph: {
       title: "Soul Ties & The Hidden Chains",
       description: "Freedom begins when hidden chains are brought into the light.",
@@ -37,6 +38,14 @@ export async function generateMetadata(): Promise<Metadata> {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600;700&display=swap"
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
